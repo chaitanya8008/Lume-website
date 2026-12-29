@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://www.lume.co.in/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.lume.co.in/images/rectangle-led-mirror-05.jpg</image:loc><image:title>Lume Double-Line Cool LED mirror with backlit double frame on a dark stone wall</image:title></image:image>
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://www.lume.co.in/bulk-orders.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.lume.co.in/images/rectangle-led-mirror-05.jpg</image:loc><image:title>Custom LED mirrors manufactured in bulk by Lume</image:title></image:image>
@@ -120,7 +120,7 @@
   </url>
   <url>
     <loc>https://www.lume.co.in/catalogue.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
